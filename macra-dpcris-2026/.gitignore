@@ -1,0 +1,6 @@
+.env
+*.pem
+*.key
+node_modules/
+01-proposal/consent-letters/*
+!01-proposal/consent-letters/.gitkeep
